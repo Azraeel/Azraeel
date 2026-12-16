@@ -321,12 +321,12 @@
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="446.8594628663802" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="446.8594628663802" y="0" width="258.2406806588169" height="8" fill="#000080"/>
-                    <rect mask="url(#languages-bar)" x="705.100143525197" y="0" width="97.937596753159" height="8" fill="#3F3F3F"/>
-                    <rect mask="url(#languages-bar)" x="803.0377402783561" y="0" width="57.907370397918946" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="860.945110676275" y="0" width="17.077775714686997" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="878.022886390962" y="0" width="41.97711360903795" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="449.903259631477" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="449.903259631477" y="0" width="252.1352539403833" height="8" fill="#000080"/>
+                    <rect mask="url(#languages-bar)" x="702.0385135718603" y="0" width="95.45365500622977" height="8" fill="#3F3F3F"/>
+                    <rect mask="url(#languages-bar)" x="797.4921685780902" y="0" width="63.0264611183986" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="860.5186296964887" y="0" width="17.60615493426869" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="878.1247846307574" y="0" width="41.875215369242596" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -338,7 +338,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>48.57%</div>
+                                <div>48.9%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -349,7 +349,7 @@
                                 HTML
                             </div>
                             <small>
-                                <div>1.86%</div>
+                                <div>1.91%</div>
                             </small>
                         </div>
                     </section>
@@ -362,7 +362,7 @@
                                 Lua
                             </div>
                             <small>
-                                <div>28.07%</div>
+                                <div>27.41%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -373,7 +373,7 @@
                                 Other
                             </div>
                             <small>
-                                <div>4.56%</div>
+                                <div>4.55%</div>
                             </small>
                         </div>
                     </section>
@@ -386,7 +386,7 @@
                                 SQF
                             </div>
                             <small>
-                                <div>10.65%</div>
+                                <div>10.38%</div>
                             </small>
                         </div>
                     </section>
@@ -399,7 +399,7 @@
                                 C++
                             </div>
                             <small>
-                                <div>6.29%</div>
+                                <div>6.85%</div>
                             </small>
                         </div>
                     </section>
@@ -544,7 +544,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 14 Dec 2026, 22:28:10 (timezone America/Chicago) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 15 Dec 2026, 21:27:21 (timezone America/Chicago) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
