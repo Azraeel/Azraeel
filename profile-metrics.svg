@@ -42,8 +42,8 @@
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            2795 Commits
+                            2807 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -321,12 +321,12 @@
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="449.627868684337" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="449.627868684337" y="0" width="253.13004826292587" height="8" fill="#000080"/>
-                    <rect mask="url(#languages-bar)" x="702.7579169472629" y="0" width="94.55003152517621" height="8" fill="#3F3F3F"/>
-                    <rect mask="url(#languages-bar)" x="797.3079484724391" y="0" width="62.442700957879055" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="859.7506494303182" y="0" width="18.769965421035405" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="878.5206148513536" y="0" width="41.47938514864648" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="449.8663594862156" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="449.8663594862156" y="0" width="251.80417327278866" height="8" fill="#000080"/>
+                    <rect mask="url(#languages-bar)" x="701.6705327590042" y="0" width="94.06733037849078" height="8" fill="#3F3F3F"/>
+                    <rect mask="url(#languages-bar)" x="795.737863137495" y="0" width="64.01997699388056" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="859.7578401313756" y="0" width="18.819086732421972" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="878.5769268637976" y="0" width="41.42307313620247" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -338,7 +338,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>48.87%</div>
+                                <div>48.9%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -349,7 +349,7 @@
                                 HTML
                             </div>
                             <small>
-                                <div>2.04%</div>
+                                <div>2.05%</div>
                             </small>
                         </div>
                     </section>
@@ -362,7 +362,7 @@
                                 Lua
                             </div>
                             <small>
-                                <div>27.51%</div>
+                                <div>27.37%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -373,7 +373,7 @@
                                 Other
                             </div>
                             <small>
-                                <div>4.51%</div>
+                                <div>4.5%</div>
                             </small>
                         </div>
                     </section>
@@ -386,7 +386,7 @@
                                 SQF
                             </div>
                             <small>
-                                <div>10.28%</div>
+                                <div>10.22%</div>
                             </small>
                         </div>
                     </section>
@@ -399,7 +399,7 @@
                                 C++
                             </div>
                             <small>
-                                <div>6.79%</div>
+                                <div>6.96%</div>
                             </small>
                         </div>
                     </section>
@@ -544,7 +544,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 16 Dec 2026, 12:39:08 (timezone America/Chicago) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 17 Dec 2026, 08:52:24 (timezone America/Chicago) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
